@@ -9,7 +9,7 @@
 * Grupo: 02
 
 * Estudiante: Isaac Herrera Monge
-
+Conclusiones
 * Carné: 2019160455
 
 # Definición del proyecto
@@ -108,3 +108,8 @@ Para el desarrollo del proyecto se siguió conceptualmente el modelo de diseño 
 ![MVC](https://media.geeksforgeeks.org/wp-content/uploads/20240219101004/MVC-Design-Pattern-.webp)
 
 Además de estos 3 paquetes tenemos un paquete llamado MISC que es donde se aloja los documentos, particularmente para esta solución se utilzó JSON para manejo de la información por orden, la intención es que la información fuera fácil de acceder y de escribir, JSON fue simplemente la forma más sencilla pero se puso usar XML o un CSV, originalmente estuve considerando la posibildad de hacer una base de datos en ProgreSQL pero lastimosamente no tuve el tiempo para implementarlo, por lo que JSON fue la solución
+
+# Conclusiones
+* Se recomienda el uso de JSONsimple, es una librería sencilla que hace lo que se ocupa sin mucho problema comparado con otras soluciones.
+* La implementación de un MVC simplifica la solucón enormemente.
+* Un mejor manejo del tiempo para siguientes proyectos mejoraría mucho la calidad del código, lastimosamente aquí no se pudo demostrar a completitud.

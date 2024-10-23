@@ -1,3 +1,19 @@
+# Portada
+
+* Tecnológico de Costa Rica
+
+* Escuela de Ingeniería en Computación
+
+* Curso: Programación Orientada a Objetos 
+
+* Grupo: 02
+
+* Estudiante: Isaac Herrera Monge
+
+* Carné: 2019160455
+
+# Definición del proyecto
+
 ### Se tienen 3 usuarios
     • Admin
     • Customer
@@ -67,3 +83,7 @@
         ◦ Terminal: Es un código de 6 caracteres exacto
     • Revisar parqueo: Revisa si la placa del parqueo está pago o no, de ser así se genera una multa que se envía por correo al dueño del carro, si la placa no está entonces debe avisar al inspector
     • Reporte: Lista de parqueos en su estado actual
+
+# Temas investigados
+
+Anteriormente había desarrollado interfaces gráficas con Netbeans, pero de unos años para acá migré al uso de las herramientas de desarrollo de Jetbrains, por lo que este proyecto lo desarrollé en IntelliJ, esto representó un reto al inicio pues el desarrollo de interfaces en este IDE es bastante diferente a Netbeans, además de que en IntelliJ uno tiene que hacer manualmente mucho de lo que en Netbeans se hace automático.

@@ -1,13 +1,13 @@
 # Welcome to Park Master
 
-### Tecnológico de Costa Rica
+Tecnológico de Costa Rica
 
-### Escuela de Ingeniería en Computación
+Escuela de Ingeniería en Computación
 
-### Curso: Programación Orientada a Objetos 
+Curso: Programación Orientada a Objetos 
 
-### Grupo: 02
+Grupo: 02
 
-### Estudiante: Isaac Herrera Monge
+Estudiante: Isaac Herrera Monge
 
-### Carné: 2019160455
+Carné: 2019160455

@@ -91,3 +91,12 @@ Anteriormente había desarrollado interfaces gráficas con Netbeans, pero de uno
 Los documentos del proyecto se manejan en JSON por lo que usé la librería JSONsimple, no hubo mucho que investigar pues la libería es bastante intuitiva y está muy bien integrada al punto que se siente como un elemento de Java.
 
 Un problema que encontré durante la realización del proyecto fue ¿Cómo hacer para que el usuario pueda colocar la fecha en el programa sin que produzca un error si coloca un símbolo simple? Por dicha tras navegar en la web encontré esta librería [JCalendar](https://toedter.com/jcalendar/ ) que solucionó parte del problema, pues insertar estas interfaces en el proyecto fue un poco complejo dado que IntelliJ no permite fácilmente el acceso a librerías externas para interfaces, por dicha se logró agregar y solucionarlo, la librería lo que hace es que brinda un botón que despliega un calendario para seleccionar una fecha
+
+# Solución
+
+Se presenta el UML de las clases del programa
+
+![UML](https://github.com/Isaacoun100/ParkMaster/blob/master/ParkMaster/src/parkmasterdiagram.png)
+
+***
+![UML Alt](https://github.com/Isaacoun100/ParkMaster/blob/master/ParkMaster/src/parkmasterdiagramlml.png)

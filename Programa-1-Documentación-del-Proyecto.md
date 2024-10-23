@@ -100,3 +100,9 @@ Se presenta el UML de las clases del programa
 
 ***
 ![UML Alt](https://github.com/Isaacoun100/ParkMaster/blob/master/ParkMaster/src/parkmasterdiagramlml.png)
+
+***
+## Organización del proyecto
+Para el desarrollo del proyecto se siguió conceptualmente el modelo de diseño MVC (Model View Controller) que me parece que se acompla muy bien para este tipo de proyectos, dentro del paquete src se tiene 4 otros paquetes, el [Model](https://github.com/Isaacoun100/ParkMaster/tree/master/ParkMaster/src/model), el [View](https://github.com/Isaacoun100/ParkMaster/tree/master/ParkMaster/src/view), el [controller](https://github.com/Isaacoun100/ParkMaster/tree/master/ParkMaster/src/controller) donde la idea es que las clases estén separadas de la manera más cohesible, en la parte del View tenemos todos los JFrames que vamos a usar para el programa, luego en el modelo tenemos todos las clases que fueron utilizadas y por último el controler que en este caso fue sólo una clases que maneja la comunicación con la "BD" que son los archivos locales JSON
+
+![MVC](https://media.geeksforgeeks.org/wp-content/uploads/20240219101004/MVC-Design-Pattern-.webp)
